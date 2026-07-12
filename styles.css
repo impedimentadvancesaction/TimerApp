@@ -1,0 +1,85 @@
+:root {
+    --bg-ready: #f3f4f6;
+    --bg-active: #dcfce7; /* Light green */
+    --bg-cooldown: #fef08a; /* Light yellow */
+    --bg-done: #fee2e2; /* Light red */
+    --text-color: #1f2937;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--bg-ready);
+    transition: background-color 0.5s ease;
+    color: var(--text-color);
+}
+
+.timer-container {
+    text-align: center;
+    background: white;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    min-width: 300px;
+}
+
+#phase-name {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+#time-display {
+    font-size: 5rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 2rem;
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+button {
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#start-btn {
+    background-color: #3b82f6;
+    color: white;
+}
+
+#start-btn.pause {
+    background-color: #f59e0b;
+}
+
+#reset-btn {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
